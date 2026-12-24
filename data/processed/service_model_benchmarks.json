@@ -1,0 +1,74 @@
+[
+  {
+    "task": "Karayolu Hızı (19 Doğrulanmış Arter, km/s)",
+    "model": "Ridge Regresyon (Doğrusal)",
+    "MAE": 1.854,
+    "RMSE": 2.478,
+    "MAPE_pct": 4.85,
+    "R2": 0.9665,
+    "selected": false
+  },
+  {
+    "task": "Karayolu Hızı (19 Doğrulanmış Arter, km/s)",
+    "model": "Karar Ağacı (CART)",
+    "MAE": 1.661,
+    "RMSE": 2.264,
+    "MAPE_pct": 4.33,
+    "R2": 0.972,
+    "selected": false
+  },
+  {
+    "task": "Karayolu Hızı (19 Doğrulanmış Arter, km/s)",
+    "model": "Random Forest (Rastgele Orman)",
+    "MAE": 1.659,
+    "RMSE": 2.267,
+    "MAPE_pct": 4.33,
+    "R2": 0.9719,
+    "selected": false
+  },
+  {
+    "task": "Karayolu Hızı (19 Doğrulanmış Arter, km/s)",
+    "model": "Gradient Boosting (GBDT - Aktif Motor)",
+    "MAE": 1.584,
+    "RMSE": 2.17,
+    "MAPE_pct": 4.11,
+    "R2": 0.9743,
+    "selected": true
+  },
+  {
+    "task": "Toplu Taşıma Talebi (14 Raylı/Metrobüs Hattı)",
+    "model": "Ridge Regresyon (Doğrusal)",
+    "MAE": 24018.078,
+    "RMSE": 30446.453,
+    "MAPE_pct": 16.94,
+    "R2": 0.9705,
+    "selected": false
+  },
+  {
+    "task": "Toplu Taşıma Talebi (14 Raylı/Metrobüs Hattı)",
+    "model": "Karar Ağacı (CART)",
+    "MAE": 20519.078,
+    "RMSE": 29098.725,
+    "MAPE_pct": 13.13,
+    "R2": 0.973,
+    "selected": false
+  },
+  {
+    "task": "Toplu Taşıma Talebi (14 Raylı/Metrobüs Hattı)",
+    "model": "Random Forest (Rastgele Orman)",
+    "MAE": 20321.892,
+    "RMSE": 28174.093,
+    "MAPE_pct": 12.51,
+    "R2": 0.9747,
+    "selected": false
+  },
+  {
+    "task": "Toplu Taşıma Talebi (14 Raylı/Metrobüs Hattı)",
+    "model": "Gradient Boosting (GBDT - Aktif Motor)",
+    "MAE": 19847.569,
+    "RMSE": 27292.485,
+    "MAPE_pct": 13.33,
+    "R2": 0.9763,
+    "selected": true
+  }
+]

@@ -1,0 +1,22 @@
+# Python & cache
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Large raw & intermediate CSV datasets (>100MB IBB monthly archives)
+data/*.csv
+data/raw/*.csv
+data/cache/
+data/processed/*.csv
+data/processed/gtfs/
+data/processed/traffic_monthly/
+data/processed/traffic_19_monthly/
+
+# Draft academic documents & OS artifacts
+*.pdf
+*.docx
+.DS_Store
+Thumbs.db

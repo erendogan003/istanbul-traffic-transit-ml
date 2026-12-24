@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 450" width="1100" height="450" style="background:#ffffff;font-family:'Segoe UI',Arial,sans-serif;">
+<text x="550" y="32" text-anchor="middle" font-size="18" font-weight="bold" fill="#1a1a1a">Okul Takvimi, Hafta Sonu, Bayram Arifesi ve Resmi Tatillerin Ulaşıma Etkisi (2023-2024)</text>
+<text x="295.0" y="58" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">Zirve Saat Ortalama Karayolu Hızı (km/s)</text>
+<rect x="70" y="70" width="450" height="300" fill="#fafafa" stroke="#ccc"/>
+<line x1="70" y1="370.0" x2="520" y2="370.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="62" y="374.0" text-anchor="end" font-size="11" fill="#555">0</text>
+<line x1="70" y1="310.0" x2="520" y2="310.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="62" y="314.0" text-anchor="end" font-size="11" fill="#555">11</text>
+<line x1="70" y1="250.0" x2="520" y2="250.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="62" y="254.0" text-anchor="end" font-size="11" fill="#555">22</text>
+<line x1="70" y1="190.0" x2="520" y2="190.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="62" y="194.0" text-anchor="end" font-size="11" fill="#555">33</text>
+<line x1="70" y1="130.0" x2="520" y2="130.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="62" y="134.0" text-anchor="end" font-size="11" fill="#555">44</text>
+<line x1="70" y1="70.0" x2="520" y2="70.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="62" y="74.0" text-anchor="end" font-size="11" fill="#555">55</text>
+<rect x="92.0" y="219.3" width="52" height="150.7" fill="#d62728" rx="3"/>
+<text x="118.0" y="213.3" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#222">27.6</text>
+<text x="118.0" y="386" text-anchor="middle" font-size="9.5" font-weight="600" fill="#333">Hafta İçi</text>
+<text x="118.0" y="399" text-anchor="middle" font-size="9.5" font-weight="600" fill="#333">(Okul Açık)</text>
+<rect x="177.0" y="205.9" width="52" height="164.1" fill="#ff7f0e" rx="3"/>
+<text x="203.0" y="199.9" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#222">30.1</text>
+<text x="203.0" y="386" text-anchor="middle" font-size="9.5" font-weight="600" fill="#333">Hafta İçi</text>
+<text x="203.0" y="399" text-anchor="middle" font-size="9.5" font-weight="600" fill="#333">(Okul Tatil/Yaz)</text>
+<rect x="262.0" y="173.2" width="52" height="196.8" fill="#9467bd" rx="3"/>
+<text x="288.0" y="167.2" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#222">36.1</text>
+<text x="288.0" y="386" text-anchor="middle" font-size="9.5" font-weight="600" fill="#333">Bayram Arifesi</text>
+<rect x="347.0" y="181.9" width="52" height="188.1" fill="#1f77b4" rx="3"/>
+<text x="373.0" y="175.9" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#222">34.5</text>
+<text x="373.0" y="386" text-anchor="middle" font-size="9.5" font-weight="600" fill="#333">Hafta Sonu</text>
+<text x="373.0" y="399" text-anchor="middle" font-size="9.5" font-weight="600" fill="#333">(Cmt-Paz)</text>
+<rect x="432.0" y="170.3" width="52" height="199.7" fill="#2ca02c" rx="3"/>
+<text x="458.0" y="164.3" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#222">36.6</text>
+<text x="458.0" y="386" text-anchor="middle" font-size="9.5" font-weight="600" fill="#333">Resmi Tatil / Bayram</text>
+<text x="815.0" y="58" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">Günlük İstanbul Raylı Sistem Yolcu Sayısı (Milyon)</text>
+<rect x="590" y="70" width="450" height="300" fill="#fafafa" stroke="#ccc"/>
+<line x1="590" y1="370.0" x2="1040" y2="370.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="582" y="374.0" text-anchor="end" font-size="11" fill="#555">0.0M</text>
+<line x1="590" y1="310.0" x2="1040" y2="310.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="582" y="314.0" text-anchor="end" font-size="11" fill="#555">0.7M</text>
+<line x1="590" y1="250.0" x2="1040" y2="250.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="582" y="254.0" text-anchor="end" font-size="11" fill="#555">1.4M</text>
+<line x1="590" y1="190.0" x2="1040" y2="190.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="582" y="194.0" text-anchor="end" font-size="11" fill="#555">2.1M</text>
+<line x1="590" y1="130.0" x2="1040" y2="130.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="582" y="134.0" text-anchor="end" font-size="11" fill="#555">2.8M</text>
+<line x1="590" y1="70.0" x2="1040" y2="70.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="582" y="74.0" text-anchor="end" font-size="11" fill="#555">3.5M</text>
+<rect x="612.0" y="93.2" width="52" height="276.8" fill="#d62728" rx="3"/>
+<text x="638.0" y="87.2" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#222">3.23M</text>
+<text x="638.0" y="386" text-anchor="middle" font-size="9.5" font-weight="600" fill="#333">Hafta İçi</text>
+<text x="638.0" y="399" text-anchor="middle" font-size="9.5" font-weight="600" fill="#333">(Okul Açık)</text>
+<rect x="697.0" y="137.4" width="52" height="232.6" fill="#ff7f0e" rx="3"/>
+<text x="723.0" y="131.4" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#222">2.71M</text>
+<text x="723.0" y="386" text-anchor="middle" font-size="9.5" font-weight="600" fill="#333">Hafta İçi</text>
+<text x="723.0" y="399" text-anchor="middle" font-size="9.5" font-weight="600" fill="#333">(Okul Tatil/Yaz)</text>
+<rect x="782.0" y="175.5" width="52" height="194.5" fill="#9467bd" rx="3"/>
+<text x="808.0" y="169.5" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#222">2.27M</text>
+<text x="808.0" y="386" text-anchor="middle" font-size="9.5" font-weight="600" fill="#333">Bayram Arifesi</text>
+<rect x="867.0" y="181.8" width="52" height="188.2" fill="#1f77b4" rx="3"/>
+<text x="893.0" y="175.8" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#222">2.20M</text>
+<text x="893.0" y="386" text-anchor="middle" font-size="9.5" font-weight="600" fill="#333">Hafta Sonu</text>
+<text x="893.0" y="399" text-anchor="middle" font-size="9.5" font-weight="600" fill="#333">(Cmt-Paz)</text>
+<rect x="952.0" y="168.6" width="52" height="201.4" fill="#2ca02c" rx="3"/>
+<text x="978.0" y="162.6" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#222">2.35M</text>
+<text x="978.0" y="386" text-anchor="middle" font-size="9.5" font-weight="600" fill="#333">Resmi Tatil / Bayram</text>
+</svg>

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" width="1100" height="460" style="background:#ffffff;font-family:'Segoe UI',Arial,sans-serif;">
+<text x="550" y="32" text-anchor="middle" font-size="18" font-weight="bold" fill="#1a1a1a">4. Aşama: Makine Öğrenmesi Tahmin Modellerinin Performans Karşılaştırması (Test Seti: Eylül-Aralık 2024)</text>
+<text x="297.5" y="63" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">Açıklayıcılık Katsayısı (R² Skoru - Yüksek Daha İyi)</text>
+<rect x="75" y="75" width="445" height="300" fill="#fafafa" stroke="#ccc"/>
+<line x1="75" y1="375.0" x2="520" y2="375.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="67" y="379.0" text-anchor="end" font-size="11" fill="#555">0.0</text>
+<line x1="75" y1="315.0" x2="520" y2="315.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="67" y="319.0" text-anchor="end" font-size="11" fill="#555">0.2</text>
+<line x1="75" y1="255.0" x2="520" y2="255.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="67" y="259.0" text-anchor="end" font-size="11" fill="#555">0.4</text>
+<line x1="75" y1="195.0" x2="520" y2="195.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="67" y="199.0" text-anchor="end" font-size="11" fill="#555">0.6</text>
+<line x1="75" y1="135.0" x2="520" y2="135.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="67" y="139.0" text-anchor="end" font-size="11" fill="#555">0.8</text>
+<line x1="75" y1="75.0" x2="520" y2="75.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="67" y="79.0" text-anchor="end" font-size="11" fill="#555">1.0</text>
+<rect x="97.0" y="100.3" width="24" height="274.7" fill="#7f7f7f" rx="2"/>
+<text x="109.0" y="96.3" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">0.92</text>
+<rect x="124.0" y="95.7" width="24" height="279.3" fill="#ff7f0e" rx="2"/>
+<text x="136.0" y="91.7" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">0.93</text>
+<rect x="151.0" y="92.0" width="24" height="283.0" fill="#1f77b4" rx="2"/>
+<text x="163.0" y="88.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">0.94</text>
+<rect x="178.0" y="89.3" width="24" height="285.7" fill="#2ca02c" rx="2"/>
+<text x="190.0" y="85.3" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">0.95</text>
+<text x="149" y="393" text-anchor="middle" font-size="10.5" font-weight="600" fill="#222">Saatlik Trafik Hızı (km/s)</text>
+<rect x="239.0" y="110.0" width="24" height="265.0" fill="#7f7f7f" rx="2"/>
+<text x="251.0" y="106.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">0.88</text>
+<rect x="266.0" y="104.6" width="24" height="270.4" fill="#ff7f0e" rx="2"/>
+<text x="278.0" y="100.6" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">0.90</text>
+<rect x="293.0" y="94.1" width="24" height="280.9" fill="#1f77b4" rx="2"/>
+<text x="305.0" y="90.1" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">0.94</text>
+<rect x="320.0" y="93.0" width="24" height="282.0" fill="#2ca02c" rx="2"/>
+<text x="332.0" y="89.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">0.94</text>
+<text x="291" y="393" text-anchor="middle" font-size="10.5" font-weight="600" fill="#222">Saatlik Araç Yoğunluğu</text>
+<rect x="381.0" y="102.2" width="24" height="272.8" fill="#7f7f7f" rx="2"/>
+<text x="393.0" y="98.2" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">0.91</text>
+<rect x="408.0" y="91.2" width="24" height="283.8" fill="#ff7f0e" rx="2"/>
+<text x="420.0" y="87.2" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">0.95</text>
+<rect x="435.0" y="87.0" width="24" height="288.0" fill="#1f77b4" rx="2"/>
+<text x="447.0" y="83.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">0.96</text>
+<rect x="462.0" y="80.6" width="24" height="294.4" fill="#2ca02c" rx="2"/>
+<text x="474.0" y="76.6" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">0.98</text>
+<text x="433" y="393" text-anchor="middle" font-size="10.5" font-weight="600" fill="#222">Toplu Taşıma Yolcu Yoğunluğu</text>
+<text x="817.5" y="63" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">Ortalama Yüzde Hata (MAPE % - Düşük Daha İyi)</text>
+<rect x="595" y="75" width="445" height="300" fill="#fafafa" stroke="#ccc"/>
+<line x1="595" y1="375.0" x2="1040" y2="375.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="587" y="379.0" text-anchor="end" font-size="11" fill="#555">%0</text>
+<line x1="595" y1="315.0" x2="1040" y2="315.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="587" y="319.0" text-anchor="end" font-size="11" fill="#555">%5</text>
+<line x1="595" y1="255.0" x2="1040" y2="255.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="587" y="259.0" text-anchor="end" font-size="11" fill="#555">%10</text>
+<line x1="595" y1="195.0" x2="1040" y2="195.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="587" y="199.0" text-anchor="end" font-size="11" fill="#555">%15</text>
+<line x1="595" y1="135.0" x2="1040" y2="135.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="587" y="139.0" text-anchor="end" font-size="11" fill="#555">%20</text>
+<line x1="595" y1="75.0" x2="1040" y2="75.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="587" y="79.0" text-anchor="end" font-size="11" fill="#555">%25</text>
+<rect x="617.0" y="309.4" width="24" height="65.6" fill="#7f7f7f" rx="2"/>
+<text x="629.0" y="305.4" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">%5.5</text>
+<rect x="644.0" y="316.7" width="24" height="58.3" fill="#ff7f0e" rx="2"/>
+<text x="656.0" y="312.7" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">%4.9</text>
+<rect x="671.0" y="322.4" width="24" height="52.6" fill="#1f77b4" rx="2"/>
+<text x="683.0" y="318.4" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">%4.4</text>
+<rect x="698.0" y="327.1" width="24" height="47.9" fill="#2ca02c" rx="2"/>
+<text x="710.0" y="323.1" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">%4.0</text>
+<text x="669" y="393" text-anchor="middle" font-size="10.5" font-weight="600" fill="#222">Saatlik Trafik Hızı (km/s)</text>
+<rect x="759.0" y="127.0" width="24" height="248.0" fill="#7f7f7f" rx="2"/>
+<text x="771.0" y="123.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">%20.7</text>
+<rect x="786.0" y="150.5" width="24" height="224.5" fill="#ff7f0e" rx="2"/>
+<text x="798.0" y="146.5" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">%18.7</text>
+<rect x="813.0" y="190.4" width="24" height="184.6" fill="#1f77b4" rx="2"/>
+<text x="825.0" y="186.4" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">%15.4</text>
+<rect x="840.0" y="198.8" width="24" height="176.2" fill="#2ca02c" rx="2"/>
+<text x="852.0" y="194.8" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">%14.7</text>
+<text x="811" y="393" text-anchor="middle" font-size="10.5" font-weight="600" fill="#222">Saatlik Araç Yoğunluğu</text>
+<rect x="901.0" y="75.0" width="24" height="300.0" fill="#7f7f7f" rx="2"/>
+<text x="913.0" y="71.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">%252.9</text>
+<rect x="928.0" y="75.0" width="24" height="300.0" fill="#ff7f0e" rx="2"/>
+<text x="940.0" y="71.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">%34.4</text>
+<rect x="955.0" y="75.0" width="24" height="300.0" fill="#1f77b4" rx="2"/>
+<text x="967.0" y="71.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">%30.8</text>
+<rect x="982.0" y="75.0" width="24" height="300.0" fill="#2ca02c" rx="2"/>
+<text x="994.0" y="71.0" text-anchor="middle" font-size="8.5" font-weight="bold" fill="#222">%37.0</text>
+<text x="953" y="393" text-anchor="middle" font-size="10.5" font-weight="600" fill="#222">Toplu Taşıma Yolcu Yoğunluğu</text>
+<rect x="120" y="420" width="16" height="12" fill="#7f7f7f" rx="2"/>
+<text x="142" y="431" font-size="11.5" font-weight="600" fill="#222">Ridge Regresyon (Baseline)</text>
+<rect x="345" y="420" width="16" height="12" fill="#ff7f0e" rx="2"/>
+<text x="367" y="431" font-size="11.5" font-weight="600" fill="#222">Karar Ağacı (CART)</text>
+<rect x="570" y="420" width="16" height="12" fill="#1f77b4" rx="2"/>
+<text x="592" y="431" font-size="11.5" font-weight="600" fill="#222">Random Forest (Rastgele Orman)</text>
+<rect x="795" y="420" width="16" height="12" fill="#2ca02c" rx="2"/>
+<text x="817" y="431" font-size="11.5" font-weight="600" fill="#222">Gradient Boosting (GBDT / XGBoost)</text>
+</svg>

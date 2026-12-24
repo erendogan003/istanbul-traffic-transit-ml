@@ -1,0 +1,170 @@
+{
+  "D100_AVCILAR_KCEKMECE": {
+    "is_new": false,
+    "sensor_count": 42,
+    "coverage_pct": 100.0,
+    "mean_night_speed": 53.7,
+    "mean_rush_speed": 34.2,
+    "mean_hourly_vehicles": 9473
+  },
+  "D100_BAKIRKOY_CEVIZLIBAG": {
+    "is_new": false,
+    "sensor_count": 28,
+    "coverage_pct": 100.0,
+    "mean_night_speed": 48.3,
+    "mean_rush_speed": 30.8,
+    "mean_hourly_vehicles": 5430
+  },
+  "D100_HALIC_MECIDIYEKOY": {
+    "is_new": false,
+    "sensor_count": 23,
+    "coverage_pct": 99.98,
+    "mean_night_speed": 50.6,
+    "mean_rush_speed": 31.9,
+    "mean_hourly_vehicles": 4613
+  },
+  "KOPRU_15_TEMMUZ_BESIKTAS": {
+    "is_new": false,
+    "sensor_count": 26,
+    "coverage_pct": 99.98,
+    "mean_night_speed": 48.6,
+    "mean_rush_speed": 30.7,
+    "mean_hourly_vehicles": 3907
+  },
+  "BUYUKDERE_LEVENT_MASLAK": {
+    "is_new": false,
+    "sensor_count": 26,
+    "coverage_pct": 99.98,
+    "mean_night_speed": 51.7,
+    "mean_rush_speed": 33.6,
+    "mean_hourly_vehicles": 2962
+  },
+  "TEM_MAHMUTBEY_SEYRANTEPE": {
+    "is_new": false,
+    "sensor_count": 41,
+    "coverage_pct": 99.98,
+    "mean_night_speed": 60.3,
+    "mean_rush_speed": 41.8,
+    "mean_hourly_vehicles": 10431
+  },
+  "KOPRU_FSM_KAVACIK": {
+    "is_new": false,
+    "sensor_count": 37,
+    "coverage_pct": 99.98,
+    "mean_night_speed": 68.2,
+    "mean_rush_speed": 42.2,
+    "mean_hourly_vehicles": 7720
+  },
+  "BASIN_EKSPRES_IKITELLI": {
+    "is_new": false,
+    "sensor_count": 23,
+    "coverage_pct": 100.0,
+    "mean_night_speed": 50.7,
+    "mean_rush_speed": 30.7,
+    "mean_hourly_vehicles": 5815
+  },
+  "SAHIL_KENNEDY_TARIHI_YARIMADA": {
+    "is_new": false,
+    "sensor_count": 26,
+    "coverage_pct": 99.98,
+    "mean_night_speed": 39.7,
+    "mean_rush_speed": 32.9,
+    "mean_hourly_vehicles": 2334
+  },
+  "D100_KADIKOY_KOZYATAGI": {
+    "is_new": false,
+    "sensor_count": 21,
+    "coverage_pct": 100.0,
+    "mean_night_speed": 55.6,
+    "mean_rush_speed": 33.0,
+    "mean_hourly_vehicles": 4090
+  },
+  "D100_BOSTANCI_KARTAL": {
+    "is_new": false,
+    "sensor_count": 50,
+    "coverage_pct": 99.98,
+    "mean_night_speed": 54.3,
+    "mean_rush_speed": 31.4,
+    "mean_hourly_vehicles": 10565
+  },
+  "TEM_UMRANIYE_ATASEHIR": {
+    "is_new": false,
+    "sensor_count": 33,
+    "coverage_pct": 99.98,
+    "mean_night_speed": 46.9,
+    "mean_rush_speed": 28.3,
+    "mean_hourly_vehicles": 6045
+  },
+  "BAGDAT_ANADOLU_SAHIL": {
+    "is_new": true,
+    "sensor_count": 46,
+    "coverage_pct": 99.98,
+    "mean_night_speed": 42.3,
+    "mean_rush_speed": 34.4,
+    "mean_hourly_vehicles": 2760
+  },
+  "TEM_ATASEHIR_SABIHA_GOKCEN": {
+    "is_new": true,
+    "sensor_count": 48,
+    "coverage_pct": 99.98,
+    "mean_night_speed": 61.7,
+    "mean_rush_speed": 41.0,
+    "mean_hourly_vehicles": 11784
+  },
+  "TEM_MAHMUTBEY_ESENYURT": {
+    "is_new": true,
+    "sensor_count": 42,
+    "coverage_pct": 100.0,
+    "mean_night_speed": 57.1,
+    "mean_rush_speed": 39.6,
+    "mean_hourly_vehicles": 8022
+  },
+  "HASDAL_ISTANBUL_HAVALIMANI": {
+    "is_new": true,
+    "sensor_count": 60,
+    "coverage_pct": 99.98,
+    "mean_night_speed": 74.5,
+    "mean_rush_speed": 70.1,
+    "mean_hourly_vehicles": 7228
+  },
+  "KOPRU_YSS_KUZEY_MARMARA": {
+    "is_new": true,
+    "sensor_count": 61,
+    "coverage_pct": 99.98,
+    "mean_night_speed": 70.2,
+    "mean_rush_speed": 72.9,
+    "mean_hourly_vehicles": 3871
+  },
+  "PIYALEPASA_BOMONTI_DOLMABAHCE": {
+    "is_new": true,
+    "sensor_count": 14,
+    "coverage_pct": 99.98,
+    "mean_night_speed": 37.0,
+    "mean_rush_speed": 25.8,
+    "mean_hourly_vehicles": 1974
+  },
+  "USKUDAR_BEYKOZ_SAHIL": {
+    "is_new": true,
+    "sensor_count": 31,
+    "coverage_pct": 99.98,
+    "mean_night_speed": 40.7,
+    "mean_rush_speed": 32.1,
+    "mean_hourly_vehicles": 1075
+  },
+  "VATAN_MILLET_FATIH": {
+    "is_new": true,
+    "sensor_count": 14,
+    "coverage_pct": 99.98,
+    "mean_night_speed": 40.3,
+    "mean_rush_speed": 26.4,
+    "mean_hourly_vehicles": 1810
+  },
+  "AVRASYA_TUNELI_GECISI": {
+    "is_new": true,
+    "sensor_count": 17,
+    "coverage_pct": 99.98,
+    "mean_night_speed": 43.3,
+    "mean_rush_speed": 35.9,
+    "mean_hourly_vehicles": 1220
+  }
+}

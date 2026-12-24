@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hava Durumu ve Takvim Etkilerine Göre Şehir İçi Trafik ve Toplu Taşıma Yoğunluğu Tahmini</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- Üst Uygulama Barı: Yalnızca Proje Başlığı + Otomatik Hava/Takvim Rozetleri + Tarih Seçici -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-icon" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+          <path d="M2 17l10 5 10-5"/>
+          <path d="M2 12l10 5 10-5"/>
+        </svg>
+      </div>
+      <h1 class="brand-title">Hava Durumu ve Takvim Etkilerine Göre Şehir İçi Trafik ve Toplu Taşıma Yoğunluğu Tahmini</h1>
+    </div>
+
+    <div class="topbar-right">
+      <!-- Otomatik Algılanan Bağlam Rozetleri (Kullanıcı Seçmez, Servis Otomatik Çözümler) -->
+      <div class="context-pills">
+        <div class="ctx-pill weather-pill" id="weatherBadge" title="Open-Meteo Otomatik İstanbul Hava Durumu">
+          <span class="ctx-icon" id="weatherIcon">☀️</span>
+          <span id="weatherText">Yükleniyor...</span>
+        </div>
+        <div class="ctx-pill calendar-pill" id="calendarBadge" title="Otomatik Takvim ve MEB Okul Durumu">
+          <span class="ctx-icon" id="calendarIcon">📅</span>
+          <span id="calendarText">Takvim çözümleniyor...</span>
+        </div>
+      </div>
+
+      <!-- Tarih Kontrolü ve Şu An Butonu -->
+      <div class="date-controls">
+        <button type="button" class="btn-now" id="btnNow" title="Bugünün şu anki saatine dön">
+          <span class="live-dot"></span> Şu An
+        </button>
+        <div class="date-stepper">
+          <button type="button" class="step-btn" id="btnPrevDay" title="Önceki Gün">‹</button>
+          <input type="date" id="datePicker" aria-label="Tahmin Tarihi Seçin" />
+          <button type="button" class="step-btn" id="btnNextDay" title="Sonraki Gün">›</button>
+        </div>
+        <button type="button" class="btn-model-table" id="btnOpenBenchmarks" title="GBDT Model Karşılaştırma Tablosunu Gör">
+          GBDT Tablosu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Ana Uygulama Gövdesi: Tam Ekran Harita + Sağ Servis Paneli -->
+  <main class="workspace">
+    <!-- Sol: İstanbul Haritası -->
+    <section class="map-stage">
+      <div id="map"></div>
+
+      <!-- Harita Üstü Katman Filtresi & Altlık Seçici -->
+      <div class="map-overlay-top">
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <div class="layer-segmented" role="tablist" aria-label="Harita Katman Seçimi">
+            <button type="button" class="seg-btn active" data-layer="all">Tümü (Yol + Metro)</button>
+            <button type="button" class="seg-btn" data-layer="roads">🛣️ Karayolu (19)</button>
+            <button type="button" class="seg-btn" data-layer="transit">🚇 Metro &amp; Metrobüs (14)</button>
+          </div>
+
+          <div class="basemap-segmented" aria-label="Harita Altlığı">
+            <button type="button" class="bm-btn active" data-basemap="light" title="Sade Açık Harita (Trafik Odaklı)">Sade Açık</button>
+            <button type="button" class="bm-btn" data-basemap="topo" title="Detaylı Topoğrafik / Şehir Haritası">Detaylı</button>
+            <button type="button" class="bm-btn" data-basemap="osm" title="OpenStreetMap Sokak Haritası">Sokak</button>
+          </div>
+        </div>
+
+        <div class="map-legend">
+          <span class="leg-item"><i class="dot green"></i> Açık / Rahat</span>
+          <span class="leg-item"><i class="dot yellow"></i> Yoğun</span>
+          <span class="leg-item"><i class="dot red"></i> Çok Yoğun</span>
+          <span class="leg-sep">|</span>
+          <span class="leg-item"><i class="legend-road-sample"></i> Karayolu (Şerit)</span>
+          <span class="leg-item"><i class="legend-rail-sample"></i> Metro / Metrobüs (Ray + Durak)</span>
+        </div>
+      </div>
+
+      <!-- Harita Altı 24 Saatlik Etkileşimli Zaman Çubuğu -->
+      <div class="timeline-dock">
+        <div class="timeline-header">
+          <div class="time-readout">
+            <button type="button" class="play-btn" id="btnPlayHours" title="24 Saatlik Akışı Oynat / Durdur">▶</button>
+            <span class="selected-hour-badge" id="hourDisplay">13:00</span>
+            <span class="selected-date-label" id="dateHumanLabel">--</span>
+          </div>
+          <span class="timeline-hint" id="periodHint">Saat seçmek için çubuğu kaydırın veya kutucuklara tıklayın</span>
+        </div>
+
+        <div class="hour-bars" id="hourBars"></div>
+        <input type="range" id="hourSlider" min="0" max="23" value="13" aria-label="Saat Seçici (00:00 - 23:00)" />
+      </div>
+    </section>
+
+    <!-- Sağ: GBDT Tahmin ve Güzergâh Servis Paneli -->
+    <aside class="side-panel">
+      <!-- Şehir Geneli Anlık Özet Kartı -->
+      <div class="panel-card city-overview-card">
+        <div class="city-kpis">
+          <div class="city-kpi">
+            <span class="ck-label">İstanbul Trafik Yoğunluğu</span>
+            <div class="ck-value-row">
+              <span class="ck-val" id="cityTrafficPct">--%</span>
+              <span class="ck-sub" id="cityAvgSpeed">-- km/s</span>
+            </div>
+            <div class="mini-meter"><div class="mini-meter-fill" id="cityTrafficBar"></div></div>
+          </div>
+          <div class="city-kpi">
+            <span class="ck-label">Metro &amp; Metrobüs Doluluk</span>
+            <div class="ck-value-row">
+              <span class="ck-val" id="cityTransitPct">--%</span>
+              <span class="ck-sub" id="cityTransitPax">-- yolcu/sa</span>
+            </div>
+            <div class="mini-meter"><div class="mini-meter-fill" id="cityTransitBar"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Seçili Yol veya Metro Hattı GBDT Tahmin Çıktısı Kartı -->
+      <div class="panel-card detail-card" id="detailCard">
+        <div class="detail-top">
+          <div>
+            <span class="detail-type-tag" id="detailTypeTag">KARAYOLU KORİDORU</span>
+            <h2 class="detail-title" id="detailTitle">Haritadan bir güzergâh seçin</h2>
+          </div>
+          <span class="status-pill" id="detailStatusPill">--</span>
+        </div>
+
+        <div class="gbdt-kpi-grid">
+          <div class="gbdt-kpi">
+            <span class="gk-lbl" id="kpi1Label">Tahmini Hız</span>
+            <strong class="gk-val" id="kpi1Val">--</strong>
+            <span class="gk-sub" id="kpi1Sub">--</span>
+          </div>
+          <div class="gbdt-kpi">
+            <span class="gk-lbl" id="kpi2Label">Saatlik Hacim</span>
+            <strong class="gk-val" id="kpi2Val">--</strong>
+            <span class="gk-sub" id="kpi2Sub">--</span>
+          </div>
+          <div class="gbdt-kpi">
+            <span class="gk-lbl" id="kpi3Label">Yoğunluk Oranı</span>
+            <strong class="gk-val" id="kpi3Val">--</strong>
+            <span class="gk-sub" id="kpi3Sub">--</span>
+          </div>
+        </div>
+
+        <div class="parallel-chips" id="parallelChips"></div>
+
+        <div class="recommendation-banner" id="detailRecommendation">
+          Harita veya aşağıdaki listeden bir yol ya da metro hattına tıklayarak GBDT tahmin detayını görüntüleyin.
+        </div>
+      </div>
+
+      <!-- Güzergâh Listesi (Karayolları & Metro/Metrobüs) -->
+      <div class="panel-card routes-list-card">
+        <div class="list-tabs">
+          <button type="button" class="list-tab active" data-tab="roads">Karayolları (19)</button>
+          <button type="button" class="list-tab" data-tab="transit">Metro &amp; Metrobüs (14)</button>
+        </div>
+        <div class="routes-scroll" id="routesList"></div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- GBDT Model Performans Karşılaştırma Tablosu Modalı -->
+  <div class="modal-backdrop hidden" id="benchmarkModal">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <div>
+          <h2 id="modalTitle">Makine Öğrenmesi Modelleri Performans Karşılaştırma Tablosu</h2>
+          <p class="modal-subtitle">19 Doğrulanmış Karayolu Koridoru (688 aktif İBB sensörü) ve 14 Raylı/Metrobüs Hattı (2023-2024 Gerçek İBB Verisi) Kronolojik Test Sonuçları</p>
+        </div>
+        <button type="button" class="modal-close" id="btnCloseBenchmarks" aria-label="Kapat">✕</button>
+      </div>
+      <div class="modal-body">
+        <table class="benchmark-table">
+          <thead>
+            <tr>
+              <th>Tahmin Görevi</th>
+              <th>Model Mimarisi</th>
+              <th>MAE</th>
+              <th>RMSE</th>
+              <th>MAPE (%)</th>
+              <th>R² Skoru</th>
+            </tr>
+          </thead>
+          <tbody id="benchmarkTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script src="/app.js"></script>
+</body>
+</html>
