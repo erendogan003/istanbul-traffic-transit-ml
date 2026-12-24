@@ -1,10 +1,12 @@
 # Istanbul Weather & Calendar-Aware Urban Traffic & Public Transit Forecasting Platform
 
-[![Live Interactive Demo](https://img.shields.io/badge/Live_Demo-Interactive_Dashboard-0ea5e9?style=for-the-badge)](https://erendogan003.github.io/demos/istanbul-ml-dashboard.html)
+[![Live Interactive Map](https://img.shields.io/badge/Live_App-Interactive_Istanbul_Map-111111?style=for-the-badge)](https://erendogan003.github.io/istanbul-map/)
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![ML](https://img.shields.io/badge/Model-Gradient_Boosting_(GBDT)-16a34a?style=for-the-badge)]()
 
-An end-to-end **spatiotemporal machine learning pipeline and decision-support web service** that forecasts **hourly road traffic speed, vehicle volume, and public rail/BRT passenger demand** across major Istanbul transport corridors by fusing municipal sensor archives, hourly meteorology, and official holiday/school calendars.
+An end-to-end **spatiotemporal machine learning pipeline and interactive Leaflet map service** that forecasts **hourly road traffic speed, vehicle volume, and public rail/BRT passenger demand** across **19 verified Istanbul highway corridors (688 active IBB sensors)** and **14 Metro, Marmaray, Tram, and Metrobüs lines** by fusing municipal sensor archives, live Open-Meteo meteorology, and official holiday/MEB school calendars.
+
+🌐 **Try the Live Interactive Map App:** **[https://erendogan003.github.io/istanbul-map/](https://erendogan003.github.io/istanbul-map/)**
 
 Developed as a **B.Sc. Computer Engineering Senior Capstone Project** by **Eren Doğan**.
 
