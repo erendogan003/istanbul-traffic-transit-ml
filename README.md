@@ -42,22 +42,6 @@ Developed as a **B.Sc. Computer Engineering Senior Capstone Project** by **Eren 
 
 ---
 
-## Visual Analytics & Evaluation Figures
-
-### 1. Model Benchmark Comparison
-![Model Benchmark Comparison](reports/figures/04_model_benchmark_comparison.svg)
-
-### 2. Actual vs. Predicted Hourly Traffic Speed
-![Actual vs Predicted Traffic Speed](reports/figures/05_actual_vs_predicted_traffic_speed.svg)
-
-### 3. Weather & Calendar Impact on Urban Mobility
-![Weather Impact](reports/figures/02_weather_impact_on_traffic_and_transit.svg)
-
-### 4. Feature Importance Ranking
-![Feature Importance](reports/figures/07_feature_importance_ranking.svg)
-
----
-
 ## Empirical Mobility Findings (Istanbul 2023–2024)
 
 - **Strong Modal Shift Under Congestion:** Peak-hour road speed exhibits a strong negative correlation with parallel rail transit ridership (**r = -0.791** on Kadıköy–Göztepe D-100/M4/Marmaray; **r = -0.719** on Mecidiyeköy–Şişli E-5/M2/Metrobüs).
